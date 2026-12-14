@@ -1,0 +1,21 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+circle_rasterizer
+best_fit_geometry
+
+# CTest temporary files
+Testing/
